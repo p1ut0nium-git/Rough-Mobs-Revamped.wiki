@@ -6,7 +6,7 @@
 
 * Can you fix this bug?
 
-   Please report all issues on my GitHub Issue Tracker.
+   Please report all issues on the [Issue Tracker](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/issues).
 
 * What version of Forge is this compiled against?
 
