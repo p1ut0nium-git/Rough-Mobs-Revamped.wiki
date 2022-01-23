@@ -19,21 +19,20 @@
 
 * Can I add localized language files?
 
-       Yes. See the instructions here: [Localization](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/wiki/Localization)
+    >Yes. See the instructions here: [Localization](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/wiki/Localization)
 
 * Are Rough Mobs custom mobs?
 
-       No. Rough Mobs are simply Vanilla mobs with special abilities and (in some cases) equipment added. The only exceptions are the Champion/Boss mobs which are custom entities.
+    >No. Rough Mobs are simply Vanilla mobs with special abilities and (in some cases) equipment added. The only exceptions are the Champion/Boss mobs which are custom entities.
 
 * Does RMR control spawn rates?
 
-       Not currently. Use something like InControl! for that.
+    >Not currently. Use something like InControl! for that.
 
 * How do I use Game Stages?
 
-       Required: Game Stages mod. You can enable each stage you want to use in the config, or simply enable the GameStages_All option to enable all of them at the same time. Now, you must give the player the enabled stages at runtime(via quests, achievements, etc.) in order for Rough Mobs with those features to spawn near them. The names of each stage to be used in game are found in the config file's gamestages comment section. Adding a game stage can be tested with: /gamestage add @p roughmobsequip. 
-
-       A custom data pack or the CraftTweaker mod are great ways to implement a Game Stages system for RMR.
+    >Required: Game Stages mod. You can enable each stage you want to use in the config, or simply enable the GameStages_All option to enable all of them at the same time. Now, you must give the player the enabled stages at runtime(via quests, achievements, etc.) in order for Rough Mobs with those features to spawn near them. The names of each stage to be used in game are found in the config file's gamestages comment section. Adding a game stage can be tested with: /gamestage add @p roughmobsequip. 
+A custom data pack or the CraftTweaker mod are great ways to implement a Game Stages system for RMR.<br/>
 
 * Do I keep the old Rough Mobs 2 mod? 
 
