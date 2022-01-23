@@ -54,12 +54,14 @@
 
     **These equipped in any dimension (dim specifier left blank)**
 
+```
     S:zombieEquipmentMainhand <
         msmlegacy:draconic_blade;3
         msmlegacy:vampiric_blade;2
         msmlegacy:relic_molten;1
         msmlegacy:wither_bane;2
     >
+```
 
 
 
