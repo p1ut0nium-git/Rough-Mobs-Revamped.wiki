@@ -63,9 +63,9 @@
     >
 ```
 
-    **These only equipped in the Nether (dim -1)**
-
 ```
+    # These items only equipped in the Nether (DIM -1)
+  
     S:zombieEquipmentOffhand <
         spartanshields:shield_basic_stone;3;-1
         spartanshields:shield_basic_gold;1;-1
