@@ -15,7 +15,7 @@ https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.12.2/src/main/resour
 https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.16.5/src/main/resources/assets/roughmobsrevamped/lang/en_us.lang
 
     {
-	"language.name": "English",
+	    "language.name": "English",
 	"language.region": "United States",
 	"language.code": "en_us",
 	"translation.test.phrase": "Testing..."
