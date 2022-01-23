@@ -9,8 +9,6 @@ Please use the sidebar to navigate.
 
 This is a revamp of [Rough Mobs 2](https://github.com/Lellson/Rough-Mobs-2 "Rough Mobs 2") for Minecraft 1.12.2 and 1.16.5, originally by [Lellson](https://github.com/Lellson). Thanks to Lellson for open sourcing his mod.
 
-* Compiled against Forge version: 1.12.2-14.23.5.2768 (snapshot_20171003)
-
 ## Features
 
 * All the features of Rough Mobs 2 +
