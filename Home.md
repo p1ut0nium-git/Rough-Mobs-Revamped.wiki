@@ -4,6 +4,7 @@ Please use the sidebar to navigate.
 
 # Rough Mobs Revamped
 [![Generic badge](https://img.shields.io/badge/version-1.12.2-orange.svg)](https://shields.io/) 
+[![Generic badge](https://img.shields.io/badge/version-1.16.5-green.svg)](https://shields.io/) 
 [![GitHub issues](https://img.shields.io/github/issues/p1ut0nium-git/Rough-Mobs-Revamped)](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/issues/) 
 [![GPLv3 license](https://img.shields.io/badge/License-GPLv3-blue.svg)](http://perso.crans.org/besson/LICENSE.html)  
 
@@ -55,6 +56,3 @@ This is a revamp of [Rough Mobs 2](https://github.com/Lellson/Rough-Mobs-2 "Roug
 * Mod on CurseForge: https://www.curseforge.com/minecraft/mc-mods/rough-mobs-revamped
 * Original mod: https://www.curseforge.com/minecraft/mc-mods/rough-mobs-2  
 <br/>  
-
-More to come…
-
