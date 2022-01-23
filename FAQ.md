@@ -22,26 +22,33 @@
 
    Yes. See the instructions here: [Localization](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/wiki/Localization)
 
-Are Rough Mobs custom mobs?
-No. Rough Mobs are simply Vanilla mobs with special abilities and (in some cases) equipment added. The only exceptions are the Champion/Boss mobs which are custom entities.
+* Are Rough Mobs custom mobs?
 
-Does RMR control spawn rates?
-Not currently. Use something like InControl for that.
+   No. Rough Mobs are simply Vanilla mobs with special abilities and (in some cases) equipment added. The only exceptions are the Champion/Boss mobs which are custom entities.
 
-How do I use Game Stages?
-Required: Game Stages mod. You can enable each stage you want to use in the config, or simply enable the GameStages_All option to enable all of them at the same time. Now, you must give the player the enabled stages at runtime(via quests, achievements, etc.) in order for Rough Mobs with those features to spawn near them. The names of each stage to be used in game are found in the config file's gamestages comment section. Adding a game stage can be tested with: /gamestage add @p roughmobsequip A custom data pack or the CraftTweaker mod are great ways to implement a Game Stages system for RMR.
+* Does RMR control spawn rates?
 
-Do I keep the old Rough Mobs 2 mod? 
-No. You can't use them both together. Delete that mod, and use this one instead. It has all the same functionality, and will conflict with the old version.
+   Not currently. Use something like InControl! for that.
 
-How do I add mod entities to have custom Attributes?
-Currently, only entities that are classified as Monsters can be added. No passive mobs. For monsters, you can add them using the mod entity’s resource location (modid:entity). For example: tektopia:guard;generic.maxHealth;1;4
+* How do I use Game Stages?
 
-How is the ‘weight’ calculated for equipment
-it works alot like adding names to a hat, then drawing from the hat. Each item in the list is added to the potential item pool X (weight) times. So a diamond sword with a weight of 3 is added to the pool 3 times, while an iron sword with a weight of 6 is added to the pool 6 times, making the total pool size 9. Then a random test is done based on the pool size. The greater an item’s weight, the more chances it has to be picked. The iron sword thus has a 6 in 9 chance of being given to the mob, assuming the give item chance test passed.
+   Required: Game Stages mod. You can enable each stage you want to use in the config, or simply enable the GameStages_All option to enable all of them at the same time. Now, you must give the player the enabled stages at runtime(via quests, achievements, etc.) in order for Rough Mobs with those features to spawn near them. The names of each stage to be used in game are found in the config file's gamestages comment section. Adding a game stage can be tested with: /gamestage add @p roughmobsequip A custom data pack or the CraftTweaker mod are great ways to implement a Game Stages system for RMR.
 
-How do I add modded items to the config?
-By using: modid:itemname;weight;(optional dimension id) - Here's an example 1.12.2 config for More Swords Legacy in the main hand, and Spartan Shields in the off hand:
+* Do I keep the old Rough Mobs 2 mod? 
+
+   No. You can't use them both together. Delete that mod, and use this one instead. It has all the same functionality, and will conflict with the old version.
+
+* How do I add mod entities to have custom Attributes?
+   
+   Currently, only entities that are classified as Monsters can be added. No passive mobs. For monsters, you can add them using the mod entity’s resource location (modid:entity). For example: tektopia:guard;generic.maxHealth;1;4
+
+* How is the ‘weight’ calculated for equipment
+
+   It works alot like adding names to a hat, then drawing from the hat. Each item in the list is added to the potential item pool X (weight) times. So a diamond sword with a weight of 3 is added to the pool 3 times, while an iron sword with a weight of 6 is added to the pool 6 times, making the total pool size 9. Then a random test is done based on the pool size. The greater an item’s weight, the more chances it has to be picked. The iron sword thus has a 6 in 9 chance of being given to the mob, assuming the give item chance test passed.
+
+* How do I add modded items to the config?
+
+   By using: modid:itemname;weight;(optional dimension id) - Here's an example 1.12.2 config for More Swords Legacy in the main hand, and Spartan Shields in the off hand:
 
     # These equipped in any dimension (dim specifier left blank)
     S:zombieEquipmentMainhand <
