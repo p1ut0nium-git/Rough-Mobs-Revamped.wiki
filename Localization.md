@@ -18,8 +18,8 @@ https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.16.5/src/main/resour
 	    "language.name": "English",
 	    "language.region": "United States",
 	    "language.code": "en_us",
-            “entity.hostilebat.name”: “Hostile Bat”,
-            “translation.warning.bossdescriptor”: “, a powerful”,
-            “translation.warning.bossaction”: “warlord, has joined the battlefield.”,
-            “translation.warning.fog”: “The thick fog reaches out for you... You begin to choke as you move through it. Perhaps you should find the source of the poisonous mist, or flee to safety.”
+        “entity.hostilebat.name”: “Hostile Bat”,
+        “translation.warning.bossdescriptor”: “, a powerful”,
+        “translation.warning.bossaction”: “warlord, has joined the battlefield.”,
+        “translation.warning.fog”: “The thick fog reaches out for you... You begin to choke as you move through it. Perhaps you should find the source of the poisonous mist, or flee to safety.”
     }
