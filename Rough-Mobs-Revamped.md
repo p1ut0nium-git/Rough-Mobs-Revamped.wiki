@@ -5,7 +5,6 @@ Please use the sidebar to navigate.
 
 <img src="https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1" width="50" height="50">
 
-# Rough Mobs Revamped
 [![Generic badge](https://img.shields.io/badge/version-1.12.2-orange.svg)](https://shields.io/) 
 [![Generic badge](https://img.shields.io/badge/version-1.16.5-green.svg)](https://shields.io/) 
 [![GitHub issues](https://img.shields.io/github/issues/p1ut0nium-git/Rough-Mobs-Revamped)](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/issues/) 
