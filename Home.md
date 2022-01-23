@@ -10,10 +10,7 @@ Please use the sidebar to navigate.
 
 [![Generic badge](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?token=LetJapsjniXUB2rOfI6tf2n8ywrsqFpGWplOlVpFpAF61wdfLcol_-k3bx9fygywYBdK35R6jhHQ5IHZ&locale.x=US) 
 
-[Donate via PayPal](https://www.paypal.com/donate/?token=LetJapsjniXUB2rOfI6tf2n8ywrsqFpGWplOlVpFpAF61wdfLcol_-k3bx9fygywYBdK35R6jhHQ5IHZ&locale.x=US)
-
 <img src="https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1" width="50" height="50">
-
 
 <br/>This is a revamp of [Rough Mobs 2](https://github.com/Lellson/Rough-Mobs-2 "Rough Mobs 2") for Minecraft 1.12.2 and 1.16.5, originally by [Lellson](https://github.com/Lellson). Thanks to Lellson for open sourcing his mod.
 
