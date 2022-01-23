@@ -6,11 +6,12 @@
 
 * Can you fix this bug?
 
-Please report all issues on my GitHub Issue Tracker.
+   Please report all issues on my GitHub Issue Tracker.
 
-What version of Forge is this compiled against?
-1.12.2 - Forge version 14.23.5.2768
-1.16.5 - Forge version 36.2.20
+* What version of Forge is this compiled against?
+
+   1.12.2 - Forge version 14.23.5.2768
+   1.16.5 - Forge version 36.2.20
 
 Is this server side, or client side?
 For 1.12.2, It is required on both client and server currently. I am looking into a way to either disable client code/features or create a client-side plugin to add client features so that server owners can have the base mod installed without clients needing it unless the server config requires it.
