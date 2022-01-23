@@ -13,9 +13,9 @@
 
 * Is this server side, or client side?
 
-       For 1.12.2, It is required on both client and server currently. I am looking into a way to either disable client code/features or create a client-side plugin to add client features so that server owners can have the base mod installed without clients needing it unless the server config requires it.
+    >For 1.12.2, It is required on both client and server currently. I am looking into a way to either disable client code/features or create a client-side plugin to add client features so that server owners can have the base mod installed without clients needing it unless the server config requires it.
 
-       For 1.16.5, it is currently server only.
+    >For 1.16.5, it is currently server only.
 
 * Can I add localized language files?
 
