@@ -50,4 +50,4 @@
 
 * How do I add modded items to the config?
 
-  
+   See the instructions here: [Adding Equipment to Mobs](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/wiki/Adding-Equipment-to-Mobs)
