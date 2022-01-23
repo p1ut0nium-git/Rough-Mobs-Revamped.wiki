@@ -2,6 +2,8 @@ Welcome to the Rough Mobs Revamped wiki!
 
 Please use the sidebar to navigate.
 
+![](https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1)
+
 <img src="https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1" width="100” height="100”>
 
 # Rough Mobs Revamped
