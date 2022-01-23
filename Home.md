@@ -8,6 +8,8 @@ Welcome to the Rough Mobs Revamped wiki!
 
 Please use the sidebar to navigate.
 
+[Donate via PayPal](https://www.paypal.com/donate/?token=LetJapsjniXUB2rOfI6tf2n8ywrsqFpGWplOlVpFpAF61wdfLcol_-k3bx9fygywYBdK35R6jhHQ5IHZ&locale.x=US)
+
 <img src="https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1" width="50" height="50">
 
 
