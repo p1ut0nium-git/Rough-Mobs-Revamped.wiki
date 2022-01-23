@@ -2,6 +2,8 @@ Welcome to the Rough Mobs Revamped wiki!
 
 Please use the sidebar to navigate.
 
+![Rough Mobs Revamped](https://media.forgecdn.net/avatars/247/41/637161034679470158.png)
+
 # Rough Mobs Revamped
 [![Generic badge](https://img.shields.io/badge/version-1.12.2-orange.svg)](https://shields.io/) 
 [![Generic badge](https://img.shields.io/badge/version-1.16.5-green.svg)](https://shields.io/) 
