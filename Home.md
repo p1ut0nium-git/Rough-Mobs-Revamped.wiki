@@ -11,7 +11,7 @@ Please use the sidebar to navigate.
 <img src="https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1" width="50" height="50">
 
 
-This is a revamp of [Rough Mobs 2](https://github.com/Lellson/Rough-Mobs-2 "Rough Mobs 2") for Minecraft 1.12.2 and 1.16.5, originally by [Lellson](https://github.com/Lellson). Thanks to Lellson for open sourcing his mod.
+<br/>This is a revamp of [Rough Mobs 2](https://github.com/Lellson/Rough-Mobs-2 "Rough Mobs 2") for Minecraft 1.12.2 and 1.16.5, originally by [Lellson](https://github.com/Lellson). Thanks to Lellson for open sourcing his mod.
 
 ## Features
 
