@@ -1,4 +1,4 @@
-Rough Mobs Revamped can be localized using language files. Push your language file to GitHub, or send it to me in a DM and I will add it to the mod. Alternatively, you can creat you own resource pack.
+Rough Mobs Revamped can be localized using language files. Push your language file to GitHub, or send it to me in a DM and I will add it to the mod. Alternatively, you can create you own resource pack.
 
 # 1.12.2
 
