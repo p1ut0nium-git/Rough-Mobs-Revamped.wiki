@@ -1,10 +1,9 @@
 # FAQ
 
 * Can you add a feature?
-
 I might. Feel free to make a request here or on my GitHub Issue Tracker.
 
-Can you fix this bug?
+* Can you fix this bug?
 Please report all issues on my GitHub Issue Tracker.
 
 What version of Forge is this compiled against?
