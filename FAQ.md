@@ -31,8 +31,8 @@
 
 * How do I use Game Stages?
 
-    >Required: Game Stages mod. You can enable each stage you want to use in the config, or simply enable the GameStages_All option to enable all of them at the same time. Now, you must give the player the enabled stages at runtime(via quests, achievements, etc.) in order for Rough Mobs with those features to spawn near them. The names of each stage to be used in game are found in the config file's gamestages comment section. Adding a game stage can be tested with: /gamestage add @p roughmobsequip. 
-A custom data pack or the CraftTweaker mod are great ways to implement a Game Stages system for RMR.<br/>
+    >Required: Game Stages mod. You can enable each stage you want to use in the config, or simply enable the GameStages_All option to enable all of them at the same time. Now, you must give the player the enabled stages at runtime(via quests, achievements, etc.) in order for Rough Mobs with those features to spawn near them. The names of each stage to be used in game are found in the config file's gamestages comment section. Adding a game stage can be tested with: /gamestage add @p roughmobsequip.<br/>
+A custom data pack or the CraftTweaker mod are great ways to implement a Game Stages system for RMR.
 
 * Do I keep the old Rough Mobs 2 mod? 
 
