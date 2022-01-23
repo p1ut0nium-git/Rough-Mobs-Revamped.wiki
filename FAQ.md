@@ -1,5 +1,3 @@
-# FAQ
-
 * Can you add a feature?
 
    I might. Feel free to make a request on the [Issue Tracker](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/issues).
