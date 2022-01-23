@@ -1,4 +1,6 @@
-You can add equipment (including equipment from other mods) using: modid:itemname;weight;(optional dimension id) - Here's an example 1.12.2 config for More Swords Legacy in the main hand, and Spartan Shields in the off hand:
+You can add equipment (including equipment from other mods) using: modid:itemname;weight;(optional dimension id).
+
+Here's an example 1.12.2 config for More Swords Legacy in the main hand, and Spartan Shields in the off hand:
 
 ```
     # These equipped in any dimension (dim specifier left blank)
