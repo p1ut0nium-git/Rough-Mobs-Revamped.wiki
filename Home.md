@@ -1,4 +1,4 @@
-Welcome to the Rough-Mobs-Revamped wiki!
+Welcome to the Rough Mobs Revamped wiki!
 
 Please use the sidebar to navigate.
 
