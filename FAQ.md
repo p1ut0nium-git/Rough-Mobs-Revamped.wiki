@@ -20,9 +20,9 @@
 
    For 1.16.5, it is currently server only.
 
-Can I add localized language files?
-Grab the en_us.lang file from here: https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.12.2/src/main/resources/assets/roughmobsrevamped/lang/en_us.lang
-Copy it into your language file and modify the translation. Put it in a resource pack or send it to me on GitHub and I will patch it into the mod.
+* Can I add localized language files?
+
+   Yes. See the instructions here: [Localization](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/wiki/Localization)
 
 Are Rough Mobs custom mobs?
 No. Rough Mobs are simply Vanilla mobs with special abilities and (in some cases) equipment added. The only exceptions are the Champion/Boss mobs which are custom entities.
