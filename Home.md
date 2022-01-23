@@ -4,6 +4,8 @@ Please use the sidebar to navigate.
 
 ![Rough Mobs Revamped](https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1)
 
+<img src="https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1" width="50" height="50">
+
 # Rough Mobs Revamped
 [![Generic badge](https://img.shields.io/badge/version-1.12.2-orange.svg)](https://shields.io/) 
 [![Generic badge](https://img.shields.io/badge/version-1.16.5-green.svg)](https://shields.io/) 
