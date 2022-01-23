@@ -2,7 +2,7 @@ You can add equipment (including equipment from other mods) using: modid:itemnam
 
 Here's an example 1.12.2 config for More Swords Legacy in the main hand, and Spartan Shields in the off hand:
 
-```json
+```us
     # These equipped in any dimension (dim specifier left blank)
 
     S:zombieEquipmentMainhand <
