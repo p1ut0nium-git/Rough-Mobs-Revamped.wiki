@@ -1,4 +1,4 @@
-## 1.12.2 Features
+## 1.12.2
 
 * All the features of Rough Mobs 2 +
 * GameStages support - 5 stages (enable each individually, or use GameStages_All to enable them all) (configurable)
@@ -22,7 +22,7 @@
 
 All the features of 1.12.2
 
-***Planned***
+## Planned
 
 * Boss monster spawn chance increases based upon number of regular Rough Mobs have been killed.
 * Add levels to rough mobs (higher levels = more hp/more dps)
