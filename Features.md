@@ -40,3 +40,4 @@ All the features of 1.12.2
 * Bosses have actual boss bar?
 * Boss ranks (lieutenant, captain, etc.)
 * Bloodmoon mod support
+* Difficulty increase based upon world age
