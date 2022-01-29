@@ -9,7 +9,7 @@ Welcome to the Rough Mobs Revamped wiki!
 
 Please use the sidebar to navigate.
 
-[![Generic badge](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?token=gxbUefQrfMow80f6-O6c0SF-NlVA5fV1kX7OKmdc8aWofzhzZtL4ppumMMLcyDwMiHDaqWHXYcri4SLb&locale.x=US) 
+[![Generic badge](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?token=tUaVIyD2K-lWLUoeNtDYnrGlcua27hEiHE1wLgPlnu4iV9Wm7xLGPW5szzKNst4IFKnmV7arncC7WnKS&locale.x=US) 
 
 <img src="https://www.dropbox.com/s/hlodlo10str0vo5/IMG_0019.jpg?raw=1" width="50" height="50">
 
