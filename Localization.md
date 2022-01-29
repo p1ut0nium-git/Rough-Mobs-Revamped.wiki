@@ -12,7 +12,7 @@ https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.12.2/src/main/resour
 
 # 1.16.5
 
-https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.16.5/src/main/resources/assets/roughmobsrevamped/lang/en_us.lang
+https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.16.5/src/main/resources/assets/roughmobsrevamped/lang/en_us.json
 
     {
 	    "language.name": "English",
