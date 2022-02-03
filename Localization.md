@@ -2,6 +2,8 @@ Rough Mobs Revamped can be localized using language files. Push your language fi
 
 # 1.12.2
 
+[text](https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.12.2/src/main/resources/assets/roughmobsrevamped/lang/en_us.lang#L1-L12)
+
 https://github.com/p1ut0nium-git/Rough-Mobs-Revamped/blob/1.12.2/src/main/resources/assets/roughmobsrevamped/lang/en_us.lang
 
     entity.hostilebat.name=Hostile Bat
